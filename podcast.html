@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon-signal.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Esto es lo que AI — Podcast sobre inteligencia artificial" />
   <meta name="twitter:description" content="Conversaciones sobre las implicaciones culturales, sociales y estratégicas de la IA." />
@@ -13,7 +13,7 @@
   <meta name="description" content="«Esto es lo que AI»: podcast de Luis Martín Pérez sobre las implicaciones sociales, culturales y estratégicas de la inteligencia artificial. Conversaciones sobre comunicación, marcas, intermediación y prescripción algorítmica." />
   <meta name="author" content="Luis Martín Pérez" />
   <meta name="google-site-verification" content="tFlkGbwWpc3RW8ynDXHtWOgoOoH0-CNMhM5ayHjetZY" />
-  <meta name="theme-color" content="#f3efe6" />
+  <meta name="theme-color" content="#edf1e9" />
   <link rel="canonical" href="https://luismartinperez.com/podcast" />
   <link rel="alternate" type="application/rss+xml" title="Esto es lo que AI — RSS" href="https://cuonda.com/esto-es-lo-que-ai/feed" />
 
@@ -28,14 +28,11 @@
   <meta name="twitter:image" content="https://luismartinperez.com/assets/luis-portada.jpg" />
   <meta name="robots" content="index, follow" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="editorial-2026-12.css" />
-  <link rel="stylesheet" href="tweaks.css" />
-  <script src="site.js" defer></script>
-  <script src="tweaks.js" defer></script>
+  <link rel="stylesheet" href="lmp-identidad-2026-12.css" />
+
+  <script src="site-identidad-2026-12.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -58,7 +55,7 @@
 
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="index.html">Luis Martín Pérez<small>IA · Comunicación · Estrategia</small></a>
+      <a class="brand" href="index.html">Luis Martín Pérez<small>IA Y COMUNICACIÓN</small></a>
       <nav class="nav" aria-label="Principal">
         <a href="sobre-mi.html">Sobre mí</a>
         <a href="narrativa-dual.html">Narrativa dual</a>
@@ -69,8 +66,8 @@
         <a href="contacto.html">Contacto</a>
       </nav>
       <div style="display:flex;gap:10px;align-items:center;justify-self:end">
-        <button class="mobile-toggle" aria-label="Abrir menú">Menú</button>
-        <button class="theme-toggle" aria-label="Cambiar modo"></button>
+        <button class="mobile-toggle" aria-label="Menú principal" aria-expanded="false">Menú</button>
+        <button class="theme-toggle" aria-label="Cambiar tema"></button>
       </div>
     </div>
   </header>
@@ -78,10 +75,8 @@
   <main>
     <section class="page-head">
       <div class="wrap">
-        <span class="eyebrow reveal">Podcast · desde 2021</span>
-        <h1 class="reveal" style="--rev-delay:80ms">
-          Esto es lo que <em>AI</em>.
-        </h1>
+        <span class="eyebrow reveal">El podcast</span>
+        <h1 class="reveal" style="--rev-delay:80ms">Esto es lo que <em>AI</em>.</h1>
         <p class="deck reveal" style="--rev-delay:160ms">
           Conversaciones sobre las implicaciones sociales, culturales y estratégicas
           de la inteligencia artificial. Lanzado antes de la explosión de la IA generativa,
@@ -107,25 +102,25 @@
               <p class="mono edition-meta">6×3 · <time datetime="2026-11-27">27 nov 2026</time> · 1 h 25 min</p>
               <h3><a href="https://cuonda.com/esto-es-lo-que-ai/audiencias-sinteticas-ciencia-o-complacencia">Audiencias sintéticas: ¿ciencia o complacencia?</a></h3>
               <p class="edition-note">Con Ana Reyes, examinamos qué pueden aportar las audiencias simuladas a la investigación y dónde pueden devolvernos justo lo que esperamos oír.</p>
-              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/audiencias-sinteticas-ciencia-o-complacencia" aria-label="Escuchar: Audiencias sintéticas: ¿ciencia o complacencia?">Escuchar en Cuonda <span aria-hidden="true">↗&#xfe0e;</span></a>
+              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/audiencias-sinteticas-ciencia-o-complacencia" aria-label="Escuchar: Audiencias sintéticas: ¿ciencia o complacencia?">Escuchar en Cuonda <span aria-hidden="true">→</span></a>
             </article>
             <article class="edition-card">
               <p class="mono edition-meta">6×2 · <time datetime="2026-10-09">9 oct 2026</time> · 1 h 33 min</p>
               <h3><a href="https://cuonda.com/index.php/esto-es-lo-que-ai/ias-fuera-de-control-peligro-o-marketing">IAs fuera de control, ¿peligro o marketing?</a></h3>
               <p class="edition-note">Una conversación sobre los límites de los agentes autónomos y la distancia entre el riesgo real y el relato que lo acompaña.</p>
-              <a class="edition-action" href="https://cuonda.com/index.php/esto-es-lo-que-ai/ias-fuera-de-control-peligro-o-marketing" aria-label="Escuchar: IAs fuera de control, ¿peligro o marketing?">Escuchar en Cuonda <span aria-hidden="true">↗&#xfe0e;</span></a>
+              <a class="edition-action" href="https://cuonda.com/index.php/esto-es-lo-que-ai/ias-fuera-de-control-peligro-o-marketing" aria-label="Escuchar: IAs fuera de control, ¿peligro o marketing?">Escuchar en Cuonda <span aria-hidden="true">→</span></a>
             </article>
             <article class="edition-card">
               <p class="mono edition-meta">6×1 · <time datetime="2026-09-04">4 sep 2026</time> · 1 h 26 min</p>
               <h3><a href="https://cuonda.com/esto-es-lo-que-ai/quien-le-pone-limites-a-la-ia">¿Quién le pone límites a la IA?</a></h3>
               <p class="edition-note">Con Gustavo Entrala, hablamos de poder y responsabilidad en la IA a partir de la encíclica Magnifica Humanitas.</p>
-              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/quien-le-pone-limites-a-la-ia" aria-label="Escuchar: ¿Quién le pone límites a la IA?">Escuchar en Cuonda <span aria-hidden="true">↗&#xfe0e;</span></a>
+              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/quien-le-pone-limites-a-la-ia" aria-label="Escuchar: ¿Quién le pone límites a la IA?">Escuchar en Cuonda <span aria-hidden="true">→</span></a>
             </article>
             <article class="edition-card">
               <p class="mono edition-meta">5×9 · <time datetime="2026-05-22">22 may 2026</time> · 54 min</p>
               <h3><a href="https://cuonda.com/esto-es-lo-que-ai/que-ai-de-nuestros-5-anos">¿Qué AI de nuestros 5 años? 🤖</a></h3>
               <p class="edition-note">Celebramos cinco años de podcast en directo: qué intuiciones sobrevivieron y cómo han cambiado nuestras preguntas.</p>
-              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/que-ai-de-nuestros-5-anos" aria-label="Escuchar: ¿Qué AI de nuestros 5 años? 🤖">Escuchar en Cuonda <span aria-hidden="true">↗&#xfe0e;</span></a>
+              <a class="edition-action" href="https://cuonda.com/esto-es-lo-que-ai/que-ai-de-nuestros-5-anos" aria-label="Escuchar: ¿Qué AI de nuestros 5 años? 🤖">Escuchar en Cuonda <span aria-hidden="true">→</span></a>
             </article>
         </div>
       </div>
