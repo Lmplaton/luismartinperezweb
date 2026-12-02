@@ -112,3 +112,11 @@ section {padding:clamp(44px,7vw,100px) 0}
   .signal-portrait img {aspect-ratio:1.9}
   .home-edition h3 span {display:none}
 }
+
+.talk-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.talk-gallery--secondary {grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px}
+@media (max-width:530px) {
+  .talk-gallery,.talk-gallery--secondary {grid-template-columns:minmax(0,1fr)}
+  main :is(h1,h2,h3,p,a) {overflow-wrap:anywhere}
+  .btn {max-width:100%}
+}
