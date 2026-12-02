@@ -31,6 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="editorial-2026-12.css" />
   <link rel="stylesheet" href="tweaks.css" />
   <script src="site.js" defer></script>
   <script src="tweaks.js" defer></script>
@@ -109,16 +110,34 @@
       <div class="wrap">
 
         <div class="topic-filter reveal" id="filter">
-          <button class="on" data-topic="all">Todos</button>
-          <button data-topic="intermediacion">Intermediación</button>
-          <button data-topic="posicionamiento">Posicionamiento en IA</button>
-          <button data-topic="narrativa">Narrativa dual</button>
-          <button data-topic="reputacion">Reputación · Confianza</button>
-          <button data-topic="cultura">Cultura · Cambio</button>
-          <button data-topic="medios">Medios</button>
+          <button type="button" aria-pressed="true" class="on" data-topic="all">Todos</button>
+          <button type="button" aria-pressed="false" data-topic="intermediacion">Intermediación</button>
+          <button type="button" aria-pressed="false" data-topic="posicionamiento">Posicionamiento en IA</button>
+          <button type="button" aria-pressed="false" data-topic="narrativa">Narrativa dual</button>
+          <button type="button" aria-pressed="false" data-topic="reputacion">Reputación · Confianza</button>
+          <button type="button" aria-pressed="false" data-topic="cultura">Cultura · Cambio</button>
+          <button type="button" aria-pressed="false" data-topic="medios">Medios</button>
         </div>
 
         <div class="ideas-list" id="ideas">
+          <a class="idea bare" data-topic="intermediacion" href="https://es.linkedin.com/pulse/de-hablar-con-la-m%C3%A1quina-delegar-en-ella-luis-mart%C3%ADn-p%C3%A9rez-sunie">
+            <time class="date" datetime="2026-10-07">7 oct 2026</time>
+            <span class="title">De hablar con la máquina a delegar en ella</span>
+            <span class="topic">Intermediación</span>
+            <span class="read">LinkedIn ↗&#xfe0e;</span>
+          </a>
+          <a class="idea bare" data-topic="cultura" href="https://es.linkedin.com/pulse/los-heraldos-del-apocailipsis-luis-mart%C3%ADn-p%C3%A9rez-elhke">
+            <time class="date" datetime="2026-09-16">16 sep 2026</time>
+            <span class="title">Los heraldos del apocAIlipsis</span>
+            <span class="topic">Cultura · Cambio</span>
+            <span class="read">LinkedIn ↗&#xfe0e;</span>
+          </a>
+          <a class="idea bare" data-topic="medios" href="https://es.linkedin.com/pulse/la-verdad-como-servicio-el-periodismo-empieza-cobrar-ia-mart%C3%ADn-p%C3%A9rez-jk5ye">
+            <time class="date" datetime="2026-07-17">17 jul 2026</time>
+            <span class="title">La verdad como servicio: el periodismo empieza a cobrar a la IA por consulta</span>
+            <span class="topic">Medios</span>
+            <span class="read">LinkedIn ↗&#xfe0e;</span>
+          </a>
           <a class="idea bare" data-topic="reputacion" href="https://www.linkedin.com/pulse/la-mala-reputaci%C3%B3n-de-ia-luis-mart%C3%ADn-p%C3%A9rez-hf8te" target="_blank" rel="noopener">
             <span class="date">May 2026</span>
             <span class="title">La mala reputación de la IA</span>
@@ -281,8 +300,10 @@
       filter.addEventListener("click", (e) => {
         const btn = e.target.closest("button[data-topic]");
         if (!btn) return;
-        filter.querySelectorAll("button").forEach(b => b.classList.remove("on"));
-        btn.classList.add("on");
+        filter.querySelectorAll("button").forEach(b => {
+          b.classList.toggle("on", b === btn);
+          b.setAttribute("aria-pressed", String(b === btn));
+        });
         const t = btn.dataset.topic;
         ideas.querySelectorAll(".idea").forEach(el => {
           const match = (t === "all" || el.dataset.topic === t);

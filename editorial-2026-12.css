@@ -1,0 +1,33 @@
+/* Editorial update: compact masthead and publication index. */
+.home-hero { padding: clamp(42px, 8vh, 105px) 0; }
+.home-mast { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 6vw, 100px); }
+.home-mast-copy { min-width: 0; }
+.home-hero .eyebrow { margin-bottom: 25px; }
+.home-hero h1 { max-width: 19ch; }
+.home-hero .lede { max-width: 48ch; }
+.home-hero .cta-row { max-width: none; margin-top: 26px; }
+.home-edition { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule-soft); }
+.home-edition h2 { margin: 0; padding: 14px 0; }
+.edition-brief { padding: 15px 0 18px; border-top: 1px solid var(--rule-soft); }
+.edition-meta { margin: 0 0 9px; color: var(--muted); line-height: 1.5; }
+.edition-brief h3, .edition-card h3 { font-family: var(--serif); font-weight: 450; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.13; margin: 0; }
+.edition-brief h3 span { color: var(--highlight); font-size: .68em; white-space: nowrap; }
+.edition-note { color: var(--ink-2); margin: 11px 0 0; line-height: 1.5; }
+.edition-action { display: inline-block; font: 600 12px/1.5 var(--mono); letter-spacing: .04em; margin-top: auto; padding-top: 18px; text-decoration: underline; text-underline-offset: .22em; }
+.home-edition a:focus-visible, .edition-grid a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.edition-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(20px, 4vw, 52px); }
+.edition-grid--episodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.edition-card { border-top: 1px solid var(--rule); padding: 18px 0 24px; display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+#contexto .thesis-visual { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 4 / 3; margin-top: 20px; }
+@media (max-width: 800px) {
+  .home-mast { grid-template-columns: minmax(0, 1fr); }
+  .edition-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 530px) {
+  .home-hero { padding-top: 33px; }
+  .home-hero .eyebrow { margin-bottom: 15px; }
+  .home-hero .lede { font-size: 19px; line-height: 1.4; }
+  .home-hero .cta-row { margin-top: 20px; gap: 8px; }
+  .home-hero .cta-row .btn { padding: 10px 12px; font-size: 10.5px; }
+  .edition-grid { grid-template-columns: minmax(0, 1fr); }
+}
