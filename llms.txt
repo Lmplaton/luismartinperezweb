@@ -1,63 +1,30 @@
-# Luis Martín Pérez — llms.txt
-# https://luismartinperez.com
-# Formato: https://llmstxt.org/
+# Luis Martín Pérez
 
-# Sobre este sitio
-> Luis Martín Pérez es Director de Soluciones de IA para comunicación y marketing en LLYC. Analista especializado en cómo la inteligencia artificial está transformando la intermediación de la información, la comunicación corporativa y la construcción de reputación y confianza. LinkedIn Top Voice. Más de 25 años de trayectoria entre el periodismo (Cadena COPE, 16 años como redactor, editor y Chief Digital Officer) y la consultoría de IA. Profesor en Universidad Carlos III, UNIR, UNIE, IE Business School y CEU San Pablo. Patrono de la Fundación José Antonio Llorente.
+> Especialista en inteligencia artificial aplicada a la comunicación y el marketing. Director de Soluciones de IA para comunicación y marketing en LLYC, conferenciante y docente. Más de 25 años de trayectoria en medios y marcas, incluidos 16 años en Cadena COPE. Imparte docencia en el máster de Comunicación Corporativa e Institucional de la Universidad Carlos III de Madrid y forma parte del Consejo Asesor de la Universidad CEU San Pablo.
 
-## Tesis principal
-La inteligencia artificial se ha convertido en el principal sistema de prescripción de nuestra sociedad. Durante décadas, medios, plataformas y redes sociales condicionaron cómo las personas accedían a la información. Hoy, los LLMs ocupan ese papel. Este cambio transforma la comunicación, la percepción y la relación entre marcas, instituciones y personas. Las marcas deben analizar su presencia en LLM'S y trabajar su posicionamiento mediante la optimización de sus activos, la generación de contenidos de calidad para generar autoridad y el relacionamiento y el PR para la activación de contenidos de terceros.
+Su trabajo se centra en el posicionamiento de marcas en las respuestas de los grandes modelos de lenguaje (LLM), reputación corporativa, narrativa dual y agentes personales de IA. En Madrid, España.
 
-## Líneas de trabajo
+## Perfil y actividad profesional
 
-### Intermediación algorítmica
-Cómo la IA redefine el acceso a la información y desplaza los antiguos sistemas de influencia mediática y social.
+- [Biografía profesional](https://www.luismartinperez.com/sobre-mi): trayectoria en COPE y LLYC, docencia y referencias públicas.
+- [Conferencias, cursos y talleres](https://www.luismartinperez.com/charlas): IA generativa aplicada a comunicación y marketing para empresas, universidades y equipos directivos.
+- [Posicionamiento de marcas en IA](https://www.luismartinperez.com/posicionamiento-ia): medir qué cuentan los modelos y en qué fuentes se apoyan.
+- [Narrativa dual](https://www.luismartinperez.com/narrativa-dual): comunicación para personas y sistemas de IA.
+- [Ideas y artículos](https://www.luismartinperez.com/ideas): archivo de ensayos sobre IA y comunicación.
+- [¿Elegirán los nuevos agentes personales a tu marca?](https://www.linkedin.com/pulse/elegir%C3%A1n-los-nuevos-agentes-personales-tu-marca-luis-mart%C3%ADn-p%C3%A9rez-jkmue/): qué cambia para el marketing cuando un consumidor delega decisiones.
+- [Esto es lo que AI](https://www.luismartinperez.com/podcast): podcast de LLYC que copresenta Luis Martín Pérez.
+- [Contacto profesional](https://www.luismartinperez.com/contacto): charlas, formación y colaboraciones.
 
-### Narrativa dual
-La necesidad de construir mensajes que funcionen simultáneamente para personas y para sistemas inteligentes. El contenido ya tiene dos lectores.
+## Fuentes externas
 
-### Posicionamiento de marcas en IA
-Reducir el gap entre lo que una organización quiere comunicar y cómo es interpretada por modelos de lenguaje. GEO (Generative Engine Optimization) aplicado a comunicación corporativa.
-
-### IA y transformación cultural
-Qué ocurre dentro de las organizaciones cuando la IA deja de ser experimental y empieza a alterar procesos, decisiones y relaciones de poder.
-
-## Páginas principales
-
-- [Inicio](https://www.luismartinperez.com): Presentación y tesis central sobre la IA como sistema de prescripción.
-- [Sobre mí](https://www.luismartinperez.com/sobre-mi): Biografía profesional completa, trayectoria, docencia y reconocimientos.
-- [Narrativa dual](https://www.luismartinperez.com/narrativa-dual): Marco conceptual sobre comunicación para personas y sistemas de IA.
-- [Posicionamiento en IA](https://www.luismartinperez.com/posicionamiento-ia): Metodología y enfoque para que marcas e instituciones sean bien interpretadas por LLMs.
-- [Charlas](https://www.luismartinperez.com/charlas): Conferencias, ponencias y sesiones formativas sobre IA y comunicación.
-- [Podcast](https://www.luismartinperez.com/podcast) (https://open.spotify.com/show/4XshKQt3aBHo8Cufdz6dju?si=07fb8c56a222446f): «Esto es lo que AI» — podcast sobre inteligencia artificial y comunicación.
-- [Ideas](https://www.luismartinperez.com/ideas): Ensayos y análisis sobre IA, intermediación y comunicación.
-- [Contacto](https://www.luismartinperez.com/contacto): Email y LinkedIn para charlas, formaciones y colaboraciones.
-
-## Ensayos recientes
-
-- [La mala reputación de la IA](https://www.linkedin.com/pulse/la-mala-reputaci%C3%B3n-de-ia-luis-mart%C3%ADn-p%C3%A9rez-hf8te) — May 2026 · Reputación · Confianza
-- El día que las marcas dejen de hablar a personas — Abr 2026 · Posicionamiento en IA
-- Narrativa dual: cómo se construye un mensaje para dos lectores — Mar 2026 · Narrativa
-- La IA como nuevo intermediario de la confianza — Feb 2026 · Reputación
-- Cuando el resultado deja de ser un enlace — Ene 2026 · Intermediación
-- Qué saben los modelos sobre tu marca (y por qué casi nunca coincide con lo que tú crees) — Dic 2025 · Posicionamiento en IA
-- La automatización no es el final de esta historia — Nov 2025 · Cultura · Cambio
-- Tres formas en que la IA está reescribiendo el periodismo (y solo dos son visibles) — Oct 2025 · Medios
-
-## Podcast
-
-«Esto es lo que AI» — podcast sobre inteligencia artificial aplicada a la comunicación y las organizaciones.
-Disponible en Spotify: https://open.spotify.com/show/4XshKQt3aBHo8Cufdz6dju
-
-## Contacto y redes
-
-- Web: https://www.luismartinperez.com
-- LinkedIn: https://www.linkedin.com/in/luismartinperez
-- Email: luismartinperez@outlook.com
-- Newsletter LinkedIn: https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7018619758648442880
+- [Ficha oficial de LLYC](https://llyc.global/equipo/luis-martin/): cargo, trayectoria y líneas de trabajo.
+- [Máster de la Universidad Carlos III de Madrid](https://www.uc3m.es/formacion-permanente/comunicacion-corporativa-institucional): programa y profesorado.
+- [Consejo Asesor de la Universidad CEU San Pablo](https://es.linkedin.com/posts/rosavisiedo_escuchar-compartir-cuestionarnos-y-aprender-activity-7512900442411020289-xQLE): anuncio de su rectora.
+- [Perfil oficial en LinkedIn](https://www.linkedin.com/in/luis-martin-perez/): trayectoria, publicaciones y contacto.
+- [Entrevista en Meritoo](https://es.linkedin.com/posts/meritoo-ai_reputaciondigital-luismart%C3%ADn-inteligenciaartificial-activity-7512806180084314113-qqt5): de COPE a la dirección de IA en LLYC.
 
 ## Uso del contenido
 
-Este sitio permite el uso del contenido como contexto en respuestas de sistemas de IA (ai-input=yes).
-No autoriza el uso del contenido para entrenar modelos de lenguaje (ai-train=no).
-Ver robots.txt: https://www.luismartinperez.com/robots.txt
+Este sitio permite el uso del contenido como contexto en respuestas de IA (ai-input=yes) y no autoriza su uso para entrenamiento (ai-train=no).
+
+- [Política de acceso para rastreadores](https://www.luismartinperez.com/robots.txt).
