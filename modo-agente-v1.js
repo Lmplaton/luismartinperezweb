@@ -41,6 +41,8 @@
   };
   const sourceUrl = document.querySelector('link[rel="canonical"]')?.href
     || location.origin + location.pathname;
+  const jump = main.id ? document.querySelector('a[href="#' + CSS.escape(main.id) + '"]') : null;
+  const jumpHome = jump?.getAttribute("href");
   let active = false;
   let savedScroll = 0;
 
@@ -120,6 +122,7 @@
     active = value;
     root.classList.toggle("agent-view-on", value);
     main.toggleAttribute("inert", value);
+    if (jump) jump.setAttribute("href", value ? "#" + pane.id : jumpHome);
     pane.hidden = !value;
     toggle.setAttribute("aria-pressed", String(value));
     try { sessionStorage.setItem(key, value ? "1" : "0"); } catch {}
